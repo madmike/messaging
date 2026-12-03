@@ -1,0 +1,13 @@
+{
+  "name": "@madmike/message-store",
+  "version": "0.1.0",
+  "type": "module",
+  "files": ["dist"],
+  "main": "./dist/message-store.js",
+  "types": "./dist/message-store.d.ts",
+  "scripts": {
+    "build": "tsc message-store.ts --declaration --module esnext --target es2020 --outDir dist",
+    "test": "node --test"
+  },
+  "devDependencies": {"typescript": "5.9.3"}
+}
